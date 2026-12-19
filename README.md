@@ -135,7 +135,7 @@ The manuscript citation will be added upon publication.
 
 ## Author
 
-Thomas A. Fuchs, MD, PhD
+Tom A.N. Fuchs, MD, PhD
 
 MS Center Amsterdam
 
